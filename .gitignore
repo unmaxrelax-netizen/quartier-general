@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+release/
+*.log
+.env
+.env.*
+qg-data.json*
+qg-mcp.json
+.DS_Store
+Thumbs.db
